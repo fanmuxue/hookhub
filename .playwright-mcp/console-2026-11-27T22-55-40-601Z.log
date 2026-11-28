@@ -1,0 +1,45 @@
+[     433ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https://umto.cnn.com/user-sync?zwmc=$UID&domain=cnn.com:1
+[    1406ms] [INFO] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {_label: INFO} storeTid: no auth token, leaving existing TID in place @ https://www.cnn.com/:24029
+[    2045ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[    2426ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://config.aps.amazon-adsystem.com/configs/3159:1
+[    2426ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://securepubads.g.doubleclick.net/tag/js/gpt.js:1
+[    2456ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795820142754:1
+[   17421ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795820147685:1
+[   17745ms] [LOG] AdFuelError event fired: CustomEvent @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   17918ms] [ERROR] The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-c07788e207be246a4fdb72b9f5bd2c36787305818c9ec218ed9a8ad6f5aed65a.min.js:1
+[   20867ms] [LOG] AdFuelError event fired: CustomEvent @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   21059ms] [ERROR] Error in loadScript. The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[   67877ms] [ERROR] Request timed out @ https://z.cdp-dev.cnn.com/zion-web-client/3.0/zion-web-client.min.js:1
+[   68312ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=2&e=0.5526169487016948:1
+[   68319ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.28310060440649354:1
+[   68326ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.33616836347363244:1
+[   68385ms] [ERROR] [WMUC]: OneTrust Error ( 2 ):  Initialization failure @ https://www.cnn.com/:429
+[   69524ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.26140495835568034:1
+[   70205ms] [WARNING] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {event: experience_execute_missing_context, _label: WARN} experienceExecute: missing context @ https://www.cnn.com/:24029
+[   70346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=2&e=0.7087284669442536:1
+[   70347ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.24152560693700365:1
+[   70349ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.760920456037361:1
+[   70535ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795820211091:1
+[   70757ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.10185869018809957:1
+[   71161ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.9758823297060046:1
+[   71341ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js:2
+[   71355ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js:2
+[   71568ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.8705586634654222:1
+[   71820ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://c.amazon-adsystem.com/aax2/apstag.js:1
+[   72042ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ads.pubmatic.com/AdServer/js/pwt/156512/6397/pwt.js:1
+[   72169ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.8103962013141569:1
+[   72972ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/ddm/trackimp/N2551335.3498843DIANOMI.COM/B35395702.443195824;dc_trk_aid=637041229;dc_trk_cid=253146921;ord=1795820213;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=0;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?:1
+[   73040ms] [LOG] MMSmartStreaming- Web SDK 2.2.1 @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   73147ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795820213699:1
+[   73176ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pagead2.googlesyndication.com/getconfig/sodar?tid=pal&tv=1.0:1
+[   73177ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   73193ms] Dl
+[   73198ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   73970ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/ddm/trackimp/N2551335.3498843DIANOMI.COM/B35395702.443195824;dc_trk_aid=637041229;dc_trk_cid=253146921;ord=1795820213;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=0;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?:1
+[   74230ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-6e360a3f/boltPlayer:1
+[   74910ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fserver.prebid.dianomi.com%2F%2Fsetuid%3Fbidder%3Dappnexus%26gdpr%3D0%26gdpr_consent%3D%26gpp%3DDBABLA~CVQqAAAAAABY.QA%26gpp_sid%3D7%26f%3Di%26uid%3D%24UID&gdpr=0&gdpr_consent=:1
+[   74936ms] [LOG] Forcing PubMatic:   @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   75041ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:89
+[   75078ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ce.lijit.com/merge?pid=80&3pid=MWY8XUS0-C-KVZC&us_privacy=1YNN:1
+[   75207ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https://umto.cnn.com/user-sync?zwmc=$UID&domain=cnn.com:1
+[   75530ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://secure.adnxs.com/getuidnb?https%3A%2F%2Fpixel.rubiconproject.com%2Ftap.php%3Fv%3D4894%26nid%3D1986%26put%3D$UID%26expires%3D30&us_privacy=1YNN:1

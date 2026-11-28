@@ -1,0 +1,4 @@
+[    1204ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://lite.cnn.com/fonts/cnn/noto_serif_display-v1.woff2:1
+[    1278ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://lite.cnn.com/fonts/cnn/cnn_sans_display-v1.woff2:1
+[    1288ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://lite.cnn.com/fonts/cnn/cnn_sans_display-bold-v1.woff2:1
+[    1416ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://lite.cnn.com/fonts/cnn/cnn_sans_display-medium-v1.woff2:1

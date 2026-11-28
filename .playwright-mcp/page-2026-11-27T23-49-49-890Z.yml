@@ -1,0 +1,287 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - heading "hookhub" [level=1] [ref=e5]
+      - paragraph [ref=e6]: Open-source hooks for Claude Code.
+    - link "What's a hook? (opens in a new tab)" [ref=e7] [cursor=pointer]:
+      - /url: https://code.claude.com/docs/en/hooks
+      - text: What's a hook? ↗
+      - generic [ref=e8]: (opens in a new tab)
+  - main [ref=e9]:
+    - region "Hook catalog" [ref=e10]:
+      - generic [ref=e11]:
+        - group "Filter by category" [ref=e12]:
+          - button "All" [pressed] [ref=e13]
+          - button "Security & Guardrails" [ref=e14]
+          - button "Formatting & Quality Gates" [ref=e15]
+          - button "Notifications" [ref=e16]
+          - button "Session & Memory" [ref=e17]
+          - button "Git & Commits" [ref=e18]
+          - button "Observability & Usage" [ref=e19]
+          - button "Voice & Announcements" [ref=e20]
+          - button "Workflow & Orchestration" [ref=e21]
+        - generic [ref=e22]:
+          - generic [ref=e23]: Search hooks by name or description
+          - searchbox "Search hooks by name or description" [ref=e24]
+      - paragraph [ref=e25]: 26 hooks
+      - list [ref=e26]:
+        - listitem [ref=e27]:
+          - article [ref=e28]:
+            - generic [ref=e29]: Security & Guardrails
+            - heading "destructive_command_guard" [level=2] [ref=e30]
+            - paragraph [ref=e31]: Blocks destructive shell, git, database and cloud commands before Claude can run them, using 50+ built-in safety packs.
+            - link "View repo (opens in a new tab)" [ref=e32] [cursor=pointer]:
+              - /url: https://github.com/Dicklesworthstone/destructive_command_guard
+              - text: View repo
+              - generic [aria-hidden] [ref=e33]: ↗
+              - generic [ref=e34]: (opens in a new tab)
+        - listitem [ref=e35]:
+          - article [ref=e36]:
+            - generic [ref=e37]: Security & Guardrails
+            - heading "cc-safety-net" [level=2] [ref=e38]
+            - paragraph [ref=e39]: Blocks destructive git and filesystem commands, and attempts to read sensitive files, before a tool call runs.
+            - link "View repo (opens in a new tab)" [ref=e40] [cursor=pointer]:
+              - /url: https://github.com/kenryu42/cc-safety-net
+              - text: View repo
+              - generic [aria-hidden] [ref=e41]: ↗
+              - generic [ref=e42]: (opens in a new tab)
+        - listitem [ref=e43]:
+          - article [ref=e44]:
+            - generic [ref=e45]: Security & Guardrails
+            - heading "claude-ignore" [level=2] [ref=e46]
+            - paragraph [ref=e47]: "Stops Claude from reading files that match your `.claudeignore` patterns, the way `.gitignore` works."
+            - link "View repo (opens in a new tab)" [ref=e48] [cursor=pointer]:
+              - /url: https://github.com/li-zhixin/claude-ignore
+              - text: View repo
+              - generic [aria-hidden] [ref=e49]: ↗
+              - generic [ref=e50]: (opens in a new tab)
+        - listitem [ref=e51]:
+          - article [ref=e52]:
+            - generic [ref=e53]: Security & Guardrails
+            - heading "tool-gate-hook" [level=2] [ref=e54]
+            - paragraph [ref=e55]: Applies TOML rules to allow, deny or prompt on each tool call, and logs every decision it makes.
+            - link "View repo (opens in a new tab)" [ref=e56] [cursor=pointer]:
+              - /url: https://github.com/kornysietsma/tool-gate-hook
+              - text: View repo
+              - generic [aria-hidden] [ref=e57]: ↗
+              - generic [ref=e58]: (opens in a new tab)
+        - listitem [ref=e59]:
+          - article [ref=e60]:
+            - generic [ref=e61]: Security & Guardrails
+            - heading "agent-guard" [level=2] [ref=e62]
+            - paragraph [ref=e63]: "Blocks `.env` reads and secret-like writes in real time, with gitleaks plus git and CI backstops."
+            - link "View repo (opens in a new tab)" [ref=e64] [cursor=pointer]:
+              - /url: https://github.com/JeongJaeSoon/agent-guard
+              - text: View repo
+              - generic [aria-hidden] [ref=e65]: ↗
+              - generic [ref=e66]: (opens in a new tab)
+        - listitem [ref=e67]:
+          - article [ref=e68]:
+            - generic [ref=e69]: Formatting & Quality Gates
+            - heading "eslint-plugin-ai-guard" [level=2] [ref=e70]
+            - paragraph [ref=e71]: Feeds ESLint findings back to the agent after edits and blocks completion when a change weakens tests.
+            - link "View repo (opens in a new tab)" [ref=e72] [cursor=pointer]:
+              - /url: https://github.com/ai-guard-dev/eslint-plugin-ai-guard
+              - text: View repo
+              - generic [aria-hidden] [ref=e73]: ↗
+              - generic [ref=e74]: (opens in a new tab)
+        - listitem [ref=e75]:
+          - article [ref=e76]:
+            - generic [ref=e77]: Formatting & Quality Gates
+            - heading "ruff-claude-hook" [level=2] [ref=e78]
+            - paragraph [ref=e79]: Runs Ruff linting and formatting automatically on the Python files Claude writes.
+            - link "View repo (opens in a new tab)" [ref=e80] [cursor=pointer]:
+              - /url: https://github.com/TMYuan/ruff-claude-hook
+              - text: View repo
+              - generic [aria-hidden] [ref=e81]: ↗
+              - generic [ref=e82]: (opens in a new tab)
+        - listitem [ref=e83]:
+          - article [ref=e84]:
+            - generic [ref=e85]: Formatting & Quality Gates
+            - heading "sloppy" [level=2] [ref=e86]
+            - paragraph [ref=e87]: Static analysis for the PHP debt AI agents leave behind, run as Claude Code hooks with a deterministic fix pass.
+            - link "View repo (opens in a new tab)" [ref=e88] [cursor=pointer]:
+              - /url: https://github.com/Heyosseus/sloppy
+              - text: View repo
+              - generic [aria-hidden] [ref=e89]: ↗
+              - generic [ref=e90]: (opens in a new tab)
+        - listitem [ref=e91]:
+          - article [ref=e92]:
+            - generic [ref=e93]: Formatting & Quality Gates
+            - heading "Andon" [level=2] [ref=e94]
+            - paragraph [ref=e95]: Stop hooks that keep the agent from claiming work is done without proof, turning each defect into a permanent check.
+            - link "View repo (opens in a new tab)" [ref=e96] [cursor=pointer]:
+              - /url: https://github.com/PrimeFoldTools/Andon
+              - text: View repo
+              - generic [aria-hidden] [ref=e97]: ↗
+              - generic [ref=e98]: (opens in a new tab)
+        - listitem [ref=e99]:
+          - article [ref=e100]:
+            - generic [ref=e101]: Notifications
+            - heading "cc-notifier" [level=2] [ref=e102]
+            - paragraph [ref=e103]: Sends smart macOS and push notifications when Claude needs attention or finishes a task.
+            - link "View repo (opens in a new tab)" [ref=e104] [cursor=pointer]:
+              - /url: https://github.com/trentmcnitt/cc-notifier
+              - text: View repo
+              - generic [aria-hidden] [ref=e105]: ↗
+              - generic [ref=e106]: (opens in a new tab)
+        - listitem [ref=e107]:
+          - article [ref=e108]:
+            - generic [ref=e109]: Notifications
+            - heading "claude-code-toast" [level=2] [ref=e110]
+            - paragraph [ref=e111]: A Notification hook that shows a macOS toast when Claude is waiting on you.
+            - link "View repo (opens in a new tab)" [ref=e112] [cursor=pointer]:
+              - /url: https://github.com/eyalzh/claude-code-toast
+              - text: View repo
+              - generic [aria-hidden] [ref=e113]: ↗
+              - generic [ref=e114]: (opens in a new tab)
+        - listitem [ref=e115]:
+          - article [ref=e116]:
+            - generic [ref=e117]: Notifications
+            - heading "aily" [level=2] [ref=e118]
+            - paragraph [ref=e119]: Sends Claude Code notifications to Discord, with one thread per tmux session.
+            - link "View repo (opens in a new tab)" [ref=e120] [cursor=pointer]:
+              - /url: https://github.com/jiunbae/aily
+              - text: View repo
+              - generic [aria-hidden] [ref=e121]: ↗
+              - generic [ref=e122]: (opens in a new tab)
+        - listitem [ref=e123]:
+          - article [ref=e124]:
+            - generic [ref=e125]: Session & Memory
+            - heading "claude-memory-compiler" [level=2] [ref=e126]
+            - paragraph [ref=e127]: Captures sessions and compiles them into a cross-referenced knowledge base that evolves with the codebase.
+            - link "View repo (opens in a new tab)" [ref=e128] [cursor=pointer]:
+              - /url: https://github.com/coleam00/claude-memory-compiler
+              - text: View repo
+              - generic [aria-hidden] [ref=e129]: ↗
+              - generic [ref=e130]: (opens in a new tab)
+        - listitem [ref=e131]:
+          - article [ref=e132]:
+            - generic [ref=e133]: Session & Memory
+            - heading "context-mode" [level=2] [ref=e134]
+            - paragraph [ref=e135]: Keeps tool output out of the context window using a local sandbox and SQLite full-text search.
+            - link "View repo (opens in a new tab)" [ref=e136] [cursor=pointer]:
+              - /url: https://github.com/mksglu/context-mode
+              - text: View repo
+              - generic [aria-hidden] [ref=e137]: ↗
+              - generic [ref=e138]: (opens in a new tab)
+        - listitem [ref=e139]:
+          - article [ref=e140]:
+            - generic [ref=e141]: Session & Memory
+            - heading "Continuous-Claude-v3" [level=2] [ref=e142]
+            - paragraph [ref=e143]: Hooks that maintain state across sessions with ledgers and handoffs, and run MCP calls without polluting context.
+            - link "View repo (opens in a new tab)" [ref=e144] [cursor=pointer]:
+              - /url: https://github.com/parcadei/Continuous-Claude-v3
+              - text: View repo
+              - generic [aria-hidden] [ref=e145]: ↗
+              - generic [ref=e146]: (opens in a new tab)
+        - listitem [ref=e147]:
+          - article [ref=e148]:
+            - generic [ref=e149]: Git & Commits
+            - heading "entireio/cli" [level=2] [ref=e150]
+            - paragraph [ref=e151]: Captures agent sessions alongside your commits, creating a searchable record of how the code was written.
+            - link "View repo (opens in a new tab)" [ref=e152] [cursor=pointer]:
+              - /url: https://github.com/entireio/cli
+              - text: View repo
+              - generic [aria-hidden] [ref=e153]: ↗
+              - generic [ref=e154]: (opens in a new tab)
+        - listitem [ref=e155]:
+          - article [ref=e156]:
+            - generic [ref=e157]: Git & Commits
+            - heading "klaudiush" [level=2] [ref=e158]
+            - paragraph [ref=e159]: A validation dispatcher that enforces git workflow standards, commit message conventions and code quality rules.
+            - link "View repo (opens in a new tab)" [ref=e160] [cursor=pointer]:
+              - /url: https://github.com/smykla-skalski/klaudiush
+              - text: View repo
+              - generic [aria-hidden] [ref=e161]: ↗
+              - generic [ref=e162]: (opens in a new tab)
+        - listitem [ref=e163]:
+          - article [ref=e164]:
+            - generic [ref=e165]: Git & Commits
+            - heading "no-ai-attribution" [level=2] [ref=e166]
+            - paragraph [ref=e167]: Blocks AI attribution trailers and "generated with" footers from landing in commits, pull requests and issues.
+            - link "View repo (opens in a new tab)" [ref=e168] [cursor=pointer]:
+              - /url: https://github.com/the-mentor/no-ai-attribution
+              - text: View repo
+              - generic [aria-hidden] [ref=e169]: ↗
+              - generic [ref=e170]: (opens in a new tab)
+        - listitem [ref=e171]:
+          - article [ref=e172]:
+            - generic [ref=e173]: Observability & Usage
+            - heading "ecotokens" [level=2] [ref=e174]
+            - paragraph [ref=e175]: Compresses shell output and file reads before they reach the model, and tracks the dollars saved.
+            - link "View repo (opens in a new tab)" [ref=e176] [cursor=pointer]:
+              - /url: https://github.com/hansipie/ecotokens
+              - text: View repo
+              - generic [aria-hidden] [ref=e177]: ↗
+              - generic [ref=e178]: (opens in a new tab)
+        - listitem [ref=e179]:
+          - article [ref=e180]:
+            - generic [ref=e181]: Observability & Usage
+            - heading "tokendoctor" [level=2] [ref=e182]
+            - paragraph [ref=e183]: Replays your past sessions to show where tokens were wasted, then applies the savings you choose.
+            - link "View repo (opens in a new tab)" [ref=e184] [cursor=pointer]:
+              - /url: https://github.com/localixai/tokendoctor
+              - text: View repo
+              - generic [aria-hidden] [ref=e185]: ↗
+              - generic [ref=e186]: (opens in a new tab)
+        - listitem [ref=e187]:
+          - article [ref=e188]:
+            - generic [ref=e189]: Voice & Announcements
+            - heading "heard" [level=2] [ref=e190]
+            - paragraph [ref=e191]: Reads a spoken summary of your agent's progress aloud when it finishes, fails or needs approval, running locally.
+            - link "View repo (opens in a new tab)" [ref=e192] [cursor=pointer]:
+              - /url: https://github.com/heardlabs/heard
+              - text: View repo
+              - generic [aria-hidden] [ref=e193]: ↗
+              - generic [ref=e194]: (opens in a new tab)
+        - listitem [ref=e195]:
+          - article [ref=e196]:
+            - generic [ref=e197]: Voice & Announcements
+            - heading "claude-code-hooks (voice)" [level=2] [ref=e198]
+            - paragraph [ref=e199]: Gives each hook event its own spoken announcement.
+            - link "View repo (opens in a new tab)" [ref=e200] [cursor=pointer]:
+              - /url: https://github.com/shanraisshan/claude-code-hooks
+              - text: View repo
+              - generic [aria-hidden] [ref=e201]: ↗
+              - generic [ref=e202]: (opens in a new tab)
+        - listitem [ref=e203]:
+          - article [ref=e204]:
+            - generic [ref=e205]: Workflow & Orchestration
+            - heading "taskmaster" [level=2] [ref=e206]
+            - paragraph [ref=e207]: A Stop hook that keeps the agent working until every plan item and user request is complete.
+            - link "View repo (opens in a new tab)" [ref=e208] [cursor=pointer]:
+              - /url: https://github.com/blader/taskmaster
+              - text: View repo
+              - generic [aria-hidden] [ref=e209]: ↗
+              - generic [ref=e210]: (opens in a new tab)
+        - listitem [ref=e211]:
+          - article [ref=e212]:
+            - generic [ref=e213]: Workflow & Orchestration
+            - heading "oh-my-agent" [level=2] [ref=e214]
+            - paragraph [ref=e215]: Installs domain presets, project hooks and parallel workflows with test gates for Claude Code.
+            - link "View repo (opens in a new tab)" [ref=e216] [cursor=pointer]:
+              - /url: https://github.com/first-fluke/oh-my-agent
+              - text: View repo
+              - generic [aria-hidden] [ref=e217]: ↗
+              - generic [ref=e218]: (opens in a new tab)
+        - listitem [ref=e219]:
+          - article [ref=e220]:
+            - generic [ref=e221]: Workflow & Orchestration
+            - heading "claude-code-prompt-improver" [level=2] [ref=e222]
+            - paragraph [ref=e223]: Rewrites loose prompts into precise ones before Claude ever sees them.
+            - link "View repo (opens in a new tab)" [ref=e224] [cursor=pointer]:
+              - /url: https://github.com/severity1/claude-code-prompt-improver
+              - text: View repo
+              - generic [aria-hidden] [ref=e225]: ↗
+              - generic [ref=e226]: (opens in a new tab)
+        - listitem [ref=e227]:
+          - article [ref=e228]:
+            - generic [ref=e229]: Workflow & Orchestration
+            - heading "subagent-tuner" [level=2] [ref=e230]
+            - paragraph [ref=e231]: Picks the model and reasoning effort for every subagent a session spawns.
+            - link "View repo (opens in a new tab)" [ref=e232] [cursor=pointer]:
+              - /url: https://github.com/Kruhlikau/subagent-tuner
+              - text: View repo
+              - generic [aria-hidden] [ref=e233]: ↗
+              - generic [ref=e234]: (opens in a new tab)

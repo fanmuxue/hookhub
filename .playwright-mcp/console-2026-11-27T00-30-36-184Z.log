@@ -1,0 +1,195 @@
+[    2828ms] [INFO] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {_label: INFO} storeTid: no storage consent, clearing stored TID @ https://www.cnn.com/:24789
+[    3617ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[    3617ms] [ERROR] %c TOS was NOT accepted, AdFuel will not load. background: red;color:white; @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[    3617ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[    6358ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:89
+[    7503ms] [ERROR] Not signed in with the identity provider. @ https://www.cnn.com/:1
+[    9859ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24593:980
+    at v._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:162617)
+    at v.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:164468)
+    at R._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:137514)
+    at R._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:222640)
+    at R._setSound (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:212667)
+    at R._handleCallback (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:206171)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:177268 @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1
+[    9872ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24593:980
+    at v._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:162617)
+    at v.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:164468)
+    at R._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:137514)
+    at R._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:222640)
+    at R._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:185511)
+    at R._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:134475)
+    at R._setSource (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:130308)
+    at R._loadMedia (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:130028)
+    at Object.<anonymous> (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:182206) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1
+[    9877ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24593:980
+    at v._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:162617)
+    at v.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:164468)
+    at R._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:185811)
+    at async R._setAdsConfigurations (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:134463)
+    at async R._setSource (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:130297) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1
+[    9907ms] [LOG] MMSmartStreaming- Web SDK 2.2.1 @ https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1
+[    9999ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24593:980
+    at v._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:162617)
+    at v.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:164468)
+    at R._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:137514)
+    at R._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:222640)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:194724
+    at i.execute (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1146685)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1148789)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1146510)
+    at l._onPlayerVolumeChange (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:249580) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1
+[   10001ms] [ERROR] FAVE -->> KeyValueStore: Error invoking key/value pair function. TypeError: window.turner_getGuid is not a function
+    at https://www.cnn.com/:24593:980
+    at v._processKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:162617)
+    at v.getKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:164468)
+    at R._updateAdKvpsConfig (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:137514)
+    at R._updateAudioKeyValuePairs (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:222640)
+    at https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:194893
+    at i.execute (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1146685)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1148789)
+    at o.dispatch (https://registry.api.cnn.io/bundles/fave/vendor-ccb335e9/vendor:1:1146510)
+    at l._onPlayerMuteChange (https://registry.api.cnn.io/bundles/fave/boltInstance-45d22e6a/boltInstance:1:249650) @ https://registry.api.cnn.io/bundles/fave/latest-4.x/js:1
+[   10040ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pagead2.googlesyndication.com/getconfig/sodar?tid=pal&tv=1.0:1
+[   10041ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   10047ms] Dl
+[   10054ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   10747ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-6e360a3f/boltPlayer:1
+[   12206ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-6e360a3f/boltPlayer:1
+[   17448ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:89
+[   61644ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https://umto.cnn.com/user-sync?zwmc=$UID&domain=cnn.com:1
+[   61668ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://www.cnn.com/fonts/cnn/noto_serif-v1.woff2 @ https://www.cnn.com/:7066
+[   61751ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://www.cnn.com/fonts/cnn/noto_serif-light.woff2 @ https://www.cnn.com/:10284
+[   62153ms] [INFO] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {_label: INFO} storeTid: no auth token, leaving existing TID in place @ https://www.cnn.com/:24789
+[   62795ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[   63075ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&ts=1795739499080:1
+[   63321ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739499499:1
+[   64043ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739500210:1
+[   64802ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://config.aps.amazon-adsystem.com/configs/3159:1
+[   65372ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://securepubads.g.doubleclick.net/tag/js/gpt.js:1
+[   66022ms] Uncaught Error: IMA SDK is either not loaded from a google domain or is not a supported version.
+    at <anonymous> (https://imasdk.googleapis.com/js/sdkloader/ima3.js:879:653)
+    at <anonymous> (https://imasdk.googleapis.com/js/sdkloader/ima3.js:880:279)
+[   66367ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=2&e=0.1704210675508877:1
+[   66368ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.573049338562414:1
+[   66368ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.9331952875440576:1
+[   66772ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.5566750720319125:1
+[   67595ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=2&e=0.1366847876353574:1
+[   67596ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.539232209990842:1
+[   67598ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.5026554550510677:1
+[   67784ms] [LOG] AdFuelError event fired: CustomEvent @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   67784ms] [ERROR] The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-c07788e207be246a4fdb72b9f5bd2c36787305818c9ec218ed9a8ad6f5aed65a.min.js:1
+[   67800ms] [LOG] AdFuelError event fired: CustomEvent @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   67801ms] [ERROR] Error in loadScript. The promise timed out. @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[   68002ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.5940051915081126:1
+[   68411ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.5203455117598983:1
+[   68819ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.15148025965621958:1
+[   69224ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.6059924247817734:1
+[   72118ms] [WARNING] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {event: experience_execute_missing_context, _label: WARN} experienceExecute: missing context @ https://www.cnn.com/:24789
+[   72575ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739508662:1
+[   73083ms] [LOG] MMSmartStreaming- Web SDK 2.2.1 @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   73197ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739509324:1
+[   73323ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pagead2.googlesyndication.com/getconfig/sodar?tid=pal&tv=1.0:1
+[   73325ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   73371ms] Dl
+[   73400ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://pubads.g.doubleclick.net/adsid/integrator.json?aos=:1
+[   73596ms] [LOG] [PTK] cookies  @ https://lightning.warnermediacdn.com/cdp/psmtk/getcdpid.html:38
+[   73598ms] [LOG] [PTK] cdpId a2c5c8c4-3c88-4f26-a45c-d05170bfdbdf @ https://lightning.warnermediacdn.com/cdp/psmtk/getcdpid.html:41
+[   73598ms] [LOG] [PTK] setting cookie in iFrame @ https://lightning.warnermediacdn.com/cdp/psmtk/getcdpid.html:42
+[   73598ms] [LOG] [PTK] setting CDPID to a2c5c8c4-3c88-4f26-a45c-d05170bfdbdf on domain warnermediacdn.com @ https://lightning.warnermediacdn.com/cdp/psmtk/getcdpid.html:16
+[   73599ms] [LOG] [PTK] expires Mon, 24 Nov 2036 00:31:49 GMT @ https://lightning.warnermediacdn.com/cdp/psmtk/getcdpid.html:18
+[   73621ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://c.amazon-adsystem.com/aax2/apstag.js:1
+[   73636ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ads.pubmatic.com/AdServer/js/pwt/156512/6397/pwt.js:1
+[   73777ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-6e360a3f/boltPlayer:1
+[   73910ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js:2
+[   74053ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js:2
+[   74883ms] [WARNING] It is recommended that a robustness level be specified. Not specifying the robustness level could result in unexpected behavior. @ https://registry.api.cnn.io/bundles/fave/boltPlayer-6e360a3f/boltPlayer:1
+[   75454ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://aax-eu.amazon-adsystem.com/s/dcm?pid=fd2c2d83-30e4-42d2-9dea-d40519bcd8e7&us_privacy=1YNN:1
+[   75454ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://s.amazon-adsystem.com/dcm?pid=94c5f526-dc47-4863-976e-c5fbd9bde1f8&us_privacy=1YNN:1
+[   75458ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rubicon&google_cm&google_sc&process_consent=T&us_privacy=1YNN:1
+[   75499ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/ddm/trackimp/N2551335.3498843DIANOMI.COM/B35395702.443195824;dc_trk_aid=637041229;dc_trk_cid=253146921;ord=1795739510;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=0;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?:1
+[   75545ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/ddm/trackimp/N2551335.3498843DIANOMI.COM/B35395702.443195824;dc_trk_aid=637041229;dc_trk_cid=253146921;ord=1795739510;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=0;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1?:1
+[   75659ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rp&google_cm&google_hm=TVdZOFhVUzAtQy1LVlpD&us_privacy=1YNN:1
+[   75872ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=rubicon&google_hm=NDY4YzY2ZGZhMGNhNTUwNTYwZWU5MWFlZjE2MjRhMzE5Yjk3MWNlMA&us_privacy=1YNN:1
+[   76314ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://s.amazon-adsystem.com/ecm3?id=MWY8XUS0-C-KVZC&ex=d-rubiconproject.com&status=ok&us_privacy=1YNN:1
+[   76363ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/prebid/setuid?bidder=rubicon&uid=MWY8XUS0-C-KVZC&us_privacy=1YNN:1
+[   76825ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://us-u.openx.net/w/1.0/cm?id=e508c905-ddce-4732-92a4-0b0f5b72a28f&r=https%3A%2F%2Fidsync.rlcdn.com%2F396846.gif%3Fserved_by%3Devergreen%26partner_uid%3D:1
+[   77257ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   77389ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://cadmus.script.ac/d2uap9jskdzp2/script.js:1
+[   77519ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739513425:1
+[   77777ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795739513914:1
+[   79069ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fserver.prebid.dianomi.com%2F%2Fsetuid%3Fbidder%3Dappnexus%26gdpr%3D0%26gdpr_consent%3D%26gpp%3DDBABLA~CVQqAAAAAABY.QA%26gpp_sid%3D7%26f%3Di%26uid%3D%24UID&gdpr=0&gdpr_consent=:1
+[   80718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpp_sid=7&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=1YNN&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80720ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=1YNN&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80917ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   81136ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://secure.adnxs.com/getuid?https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dmd7r6V9RM2tpclF5WnVObkxENW1IVUpQSkxWV01UJTJGMTR3RE5VbHhlVHclMkZUU1JNTSUzRA%26u%3d%24UID&gdpr=&gdpr_consent=:1
+[   81136ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=commerce_grid_dbm&google_hm=k-S1hgr--HemRyrLcSEB04uOnI-RX8g4kGX9QwSQ&google_cm&google_redir=https%3a%2f%2fssp-sync.criteo.com%2fuser-sync%2fmatch%3fp%3dB-DGh190UHhDN0VjeWt4MSUyQjE0OHhxcVNmZ2hCbWxQUnl0QyUyQjAyMDNpUzFYTzNTMCUzRA%26u%3d%25%25GOOGLE_GID%25%25&gdpr=&gdpr_consent=:1
+[   81683ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&us_privacy=1YNN&gpp=DBABLA%7ECVQqAAAAAABY.QA&gpp_sid=7&gpc=0&dnt=0&lmt=0:1
+[   81686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   82868ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?cs=1&vsid=1312938566623046000V10&type=sov&ovsid=[UID]&redir=https%3A%2F%2Fcs.krushmedia.com%2Fa22c97a398162cd2b45b2be65de85a42.gif%3Fpuid%3D%24UID:1
+[   82899ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?cs=1&vsid=1312938566623046000V10&type=sov&ovsid=[UID]&redir=https%3A%2F%2Fcs.krushmedia.com%2Fa22c97a398162cd2b45b2be65de85a42.gif%3Fpuid%3D%24UID:1
+[   81683ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&us_privacy=1YNN&gpp=DBABLA%7ECVQqAAAAAABY.QA&gpp_sid=7&gpc=0&dnt=0&lmt=0:1
+[   81686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   81683ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&us_privacy=1YNN&gpp=DBABLA%7ECVQqAAAAAABY.QA&gpp_sid=7&gpc=0&dnt=0&lmt=0:1
+[   81686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83524ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83795ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://de.tynt.com/deb/?m=xch&rt=html&id=0010b00002ZoRYhAAN&ru=https%3A%2F%2Fcs.krushmedia.com%2Fbab275f2c431a4602c12e1d489dd0838.gif%3Fpuid%3D33XUSERID33X:1
+[   83836ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.1rx.io/usersync2/rmpssp?sub=digimed&redir=https%3A%2F%2Fcs.krushmedia.com%2Fbcceb9af87ecb29c4c43c11ae93b1cc9.gif%3Fpuid%3D%5BRX_UUID%5D%26gdpr%3D%5BGDPR%5D%26gdpr_consent%3D%5BGDPR_CONSENT%5D%26ccpa%3D%5BCCPA%5D%26coppa%3D%5BCOPPA%5D:1
+[   83977ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.1rx.io/usersync2/rmpssp?sub=krush:1
+[   84051ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://de.tynt.com/deb/?m=xch&rt=html&id=0010b00002ZoRYhAAN&ru=https%3A%2F%2Fcs.krushmedia.com%2Fbab275f2c431a4602c12e1d489dd0838.gif%3Fpuid%3D33XUSERID33X:1
+[   84110ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.1rx.io/usersync2/rmpssp?sub=digimed&redir=https%3A%2F%2Fcs.krushmedia.com%2Fbcceb9af87ecb29c4c43c11ae93b1cc9.gif%3Fpuid%3D%5BRX_UUID%5D%26gdpr%3D%5BGDPR%5D%26gdpr_consent%3D%5BGDPR_CONSENT%5D%26ccpa%3D%5BCCPA%5D%26coppa%3D%5BCOPPA%5D:1
+[   80718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpp_sid=7&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=1YNN&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80720ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=1YNN&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80917ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   84275ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.1rx.io/usersync2/rmpssp?sub=krush:1
+[   80718ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpp_sid=7&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80719ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=1YNN&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80720ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=1YNN&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   80916ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   80917ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   84933ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://cm.g.doubleclick.net/pixel?google_nid=bidswitch_dbm&google_cm&google_sc&ssp=sonobi&bsw_param=509870d6-cc66-4be6-820b-fa4f2232330c&google_hm=NTA5ODcwZDYtY2M2Ni00YmU2LTgyMGItZmE0ZjIyMzIzMzBj&gdpr_consent=&gdpr=0:1
+[   85128ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ce.lijit.com/merge?pid=102&3pid=[UID]&gdpr=[GDPR]&gdpr_consent=[GDPR_CONSENT]&us_privacy=[CCPA]&gpp=[GPP]&gpp_sid=[GPP_SID]:1
+[   85354ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   85354ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   85355ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   85363ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   85363ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ce.lijit.com/merge?pid=102&3pid=[UID]&gdpr=[GDPR]&gdpr_consent=[GDPR_CONSENT]&us_privacy=[CCPA]&gpp=[GPP]&gpp_sid=[GPP_SID]:1
+[   85393ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https://id5-sync.com/c/434/2/8/2.gif?puid=$UID&gdpr=0&gdpr_consent=:1
+[   81683ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&us_privacy=1YNN&gpp=DBABLA%7ECVQqAAAAAABY.QA&gpp_sid=7&gpc=0&dnt=0&lmt=0:1
+[   81686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83524ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   85658ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dappnexus%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   85658ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ap.lijit.com/pixel?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=&redir=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dsovrn%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24UID:1
+[   85658ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb.openx.net/sync/prebid?gdpr=0&gdpr_consent=&us_privacy=&r=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dopenx%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%24%7BUID%7D:1
+[   85658ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image8.pubmatic.com/AdServer/ImgSync?p=158355&gdpr=0&gdpr_consent=&us_privacy=&pu=https%3A%2F%2Fusw1-sync.a-mo.net%2Fsetuid%3Fbidder%3Dpubmatic%26A%3D4525ae1a-d0e2-4153-a4f8-34880ac9dab7%26uid%3D%23PMUID:1
+[   85680ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   81683ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&us_privacy=1YNN&gpp=DBABLA%7ECVQqAAAAAABY.QA&gpp_sid=7&gpc=0&dnt=0&lmt=0:1
+[   81686ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83231ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   83524ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   85680ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   85964ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://rtb-use.mfadsrvr.com/sync?ssp=nplus1&gdpr=0&gpc=0&dnt=0&lmt=0:1
+[   85983ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://sync.1rx.io/usersync2/rmphb?gdpr=0&gdpr_consent=&us_privacy=&redir=https%3A%2F%2Fserver.prebid.dianomi.com%2F%2Fsetuid%3Fbidder%3Dunruly%26gdpr%3D0%26gdpr_consent%3D%26gpp%3D%26gpp_sid%3D%26f%3Di%26uid%3D%5BRX_UUID%5D:1
+[   86204ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTM4NTgmdGw9NDMyMDA=&piggybackCookie=[UID]&gdpr=[GDPR]&gdpr_consent=[GDPR_CONSENT]&gpp=[GPP]&gpp_sid=[GPP_SID]:1
+[   86206ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://s.amazon-adsystem.com/dcm?pid=6c6fd2c8-c9f3-4a37-9a77-029dc3cc98b3&id=719186cef2&gdpr=0&gdpr_consent=[GDPR_CONSENT]:1
+[   86591ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://image2.pubmatic.com/AdServer/Pug?vcode=bz0yJnR5cGU9MSZjb2RlPTM4NTgmdGw9NDMyMDA=&piggybackCookie=[UID]&gdpr=[GDPR]&gdpr_consent=[GDPR_CONSENT]&gpp=[GPP]&gpp_sid=[GPP_SID]:1

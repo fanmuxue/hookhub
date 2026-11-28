@@ -1,0 +1,60 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading "hookhub" [level=1] [ref=e5]
+        - paragraph [ref=e6]: Open-source hooks for Claude Code.
+      - link "What's a hook? (opens in a new tab)" [ref=e7] [cursor=pointer]:
+        - /url: https://code.claude.com/docs/en/hooks
+        - text: What's a hook? ↗
+        - generic [ref=e8]: (opens in a new tab)
+    - main [ref=e9]:
+      - region "Hook catalog" [ref=e10]:
+        - generic [ref=e11]:
+          - group "Filter by category" [ref=e12]:
+            - button "All" [ref=e13]
+            - button "Security & Guardrails" [ref=e14]
+            - button "Formatting & Quality Gates" [ref=e15]
+            - button "Notifications" [ref=e16]
+            - button "Session & Memory" [ref=e17]
+            - button "Git & Commits" [active] [pressed] [ref=e18]
+            - button "Observability & Usage" [ref=e19]
+            - button "Voice & Announcements" [ref=e20]
+            - button "Workflow & Orchestration" [ref=e21]
+          - generic [ref=e22]:
+            - generic [ref=e23]: Search hooks by name or description
+            - searchbox "Search hooks by name or description" [ref=e24]
+        - paragraph [ref=e25]: 3 of 26 hooks
+        - list [ref=e26]:
+          - listitem [ref=e147]:
+            - article [ref=e148]:
+              - generic [ref=e149]: Git & Commits
+              - heading "entireio/cli" [level=2] [ref=e150]
+              - paragraph [ref=e151]: Captures agent sessions alongside your commits, creating a searchable record of how the code was written.
+              - link "View repo (opens in a new tab)" [ref=e152] [cursor=pointer]:
+                - /url: https://github.com/entireio/cli
+                - text: View repo
+                - generic [aria-hidden] [ref=e153]: ↗
+                - generic [ref=e154]: (opens in a new tab)
+          - listitem [ref=e155]:
+            - article [ref=e156]:
+              - generic [ref=e157]: Git & Commits
+              - heading "klaudiush" [level=2] [ref=e158]
+              - paragraph [ref=e159]: A validation dispatcher that enforces git workflow standards, commit message conventions and code quality rules.
+              - link "View repo (opens in a new tab)" [ref=e160] [cursor=pointer]:
+                - /url: https://github.com/smykla-skalski/klaudiush
+                - text: View repo
+                - generic [aria-hidden] [ref=e161]: ↗
+                - generic [ref=e162]: (opens in a new tab)
+          - listitem [ref=e163]:
+            - article [ref=e164]:
+              - generic [ref=e165]: Git & Commits
+              - heading "no-ai-attribution" [level=2] [ref=e166]
+              - paragraph [ref=e167]: Blocks AI attribution trailers and "generated with" footers from landing in commits, pull requests and issues.
+              - link "View repo (opens in a new tab)" [ref=e168] [cursor=pointer]:
+                - /url: https://github.com/the-mentor/no-ai-attribution
+                - text: View repo
+                - generic [aria-hidden] [ref=e169]: ↗
+                - generic [ref=e170]: (opens in a new tab)
+  - button "Open Next.js Dev Tools" [ref=e240] [cursor=pointer]
+  - alert [ref=e244]

@@ -1,0 +1,9 @@
+[    1968ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ib.adnxs.com/getuid?https://umto.cnn.com/user-sync?zwmc=$UID&domain=cnn.com:1
+[    3706ms] [INFO] {browserVersion: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36} {file: /index.js} {_label: INFO} storeTid: no auth token, leaving existing TID in place @ https://www.cnn.com/:24029
+[    5171ms] [LOG] AdFuelError event fired: CustomEvent @ https://www.cnn.com/media/sites/js/bundles/cnn-adfuel-body-5cb5aa4c17e452a60f10ee22c4943a8b9d955029b03de4bb0dbc5ae160ec8e1e.min.js:1
+[    5599ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://config.aps.amazon-adsystem.com/configs/3159:1
+[    5600ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://securepubads.g.doubleclick.net/tag/js/gpt.js:1
+[    5647ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=AAM&d_rtbd=json&d_ver=2&d_orgid=7FF852E2556756057F000101%40AdobeOrg&d_nsid=0&d_mid=65299490803388993810071723321430184053&ts=1795820048467:1
+[    6227ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=2&e=0.30998732798433626:1
+[    6229ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad-delivery.net/px.gif?ch=1&e=0.2216181492626479:1
+[    6230ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_CLOSED @ https://ad.doubleclick.net/favicon.ico?ad=300x250&ad_box_=1&adnet=1&showad=1&size=250x250&e=0.852206955664289:1

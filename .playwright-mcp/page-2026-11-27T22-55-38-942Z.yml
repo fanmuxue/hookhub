@@ -1,0 +1,325 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "CNN" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - text: 11/27/2026
+  - generic [ref=e7]:
+    - paragraph [ref=e8]: Latest Stories
+    - list [ref=e9]:
+      - listitem [ref=e10]:
+        - link "What we know about the Princess of Wales’ new documentary" [ref=e11] [cursor=pointer]:
+          - /url: /2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl
+      - listitem [ref=e12]:
+        - link "New York City Mayor Zohran Mamdani undergoes surgery after a soccer injury" [ref=e13] [cursor=pointer]:
+          - /url: /2026/11/27/us/mamdani-surgery-achilles-tendon
+      - listitem [ref=e14]:
+        - link "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over ‘links to terrorist acts’" [ref=e15] [cursor=pointer]:
+          - /url: /2026/11/27/americas/costa-rica-francesca-albanese-un-palestinians-intl-latam
+      - listitem [ref=e16]:
+        - link "Pentagon committed $81 million to Guantanamo migrant mission that held just 849 people" [ref=e17] [cursor=pointer]:
+          - /url: /2026/11/27/politics/us-military-spent-81-million-migrants-guantanamo-bay
+      - listitem [ref=e18]:
+        - link "OpenAI countersues Apple in ongoing trade secrets fight" [ref=e19] [cursor=pointer]:
+          - /url: /2026/11/27/tech/openai-apple-countersuit
+      - listitem [ref=e20]:
+        - link "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen" [ref=e21] [cursor=pointer]:
+          - /url: /2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl
+      - listitem [ref=e22]:
+        - 'link "Two missed Olympics, two devastating injuries, one world title: Skye Blakely’s long road back" [ref=e23] [cursor=pointer]':
+          - /url: /2026/11/27/sport/skye-blakely-gymnastics-olympics
+      - listitem [ref=e24]:
+        - link "Putin’s biggest ally questions a key claim Russia uses to justify invasion of Ukraine" [ref=e25] [cursor=pointer]:
+          - /url: /2026/11/27/world/putin-lukashenko-ukraine-russia-mongolia-intl
+      - listitem [ref=e26]:
+        - link "Australian police hunt ‘absolute jerk’ who attacked iconic ancient tree with chainsaw" [ref=e27] [cursor=pointer]:
+          - /url: /2026/11/27/travel/vandals-chainsaw-king-jarrah-intl-scli
+      - listitem [ref=e28]:
+        - link "What’s behind Trump’s post about Iraq?" [ref=e29] [cursor=pointer]:
+          - /url: /2026/11/27/middleeast/iraq-kurdish-trump-al-zaidi-intl
+      - listitem [ref=e30]:
+        - link "Oil prices are again rising – here’s why" [ref=e31] [cursor=pointer]:
+          - /url: /2026/11/27/business/oil-prices-rising-intl
+      - listitem [ref=e32]:
+        - link "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down" [ref=e33] [cursor=pointer]:
+          - /url: /2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down
+      - listitem [ref=e34]:
+        - link "Tyson Fury’s wife clarifies that he has not been diagnosed with schizophrenia" [ref=e35] [cursor=pointer]:
+          - /url: /2026/11/27/sport/paris-tyson-fury-clarifies-schizophrenia-diagnosis-intl-scli
+      - listitem [ref=e36]:
+        - link "For Nike, a comeback is a marathon and not a sprint" [ref=e37] [cursor=pointer]:
+          - /url: /2026/11/27/business/nike-comeback-turnaround-plan
+      - listitem [ref=e38]:
+        - link "British woman drugged and raped by husband didn’t initially believe police, court hears" [ref=e39] [cursor=pointer]:
+          - /url: /2026/11/25/uk/british-mass-rape-survivor-testifies-court-intl
+      - listitem [ref=e40]:
+        - link "Tracking current TSA wait times at select major airports" [ref=e41] [cursor=pointer]:
+          - /url: /us/airport-tsa-wait-time-live-updates-vis
+      - listitem [ref=e42]:
+        - link "This museum wants you to get sweaty while enjoying its art" [ref=e43] [cursor=pointer]:
+          - /url: /2026/11/27/travel/museum-kunstpalast-exercise-scli-intl
+      - listitem [ref=e44]:
+        - link "Supreme Court to tackle AR-15 bans in blockbuster Second Amendment case" [ref=e45] [cursor=pointer]:
+          - /url: /2026/11/27/politics/supreme-court-ar-15-ban-second-amendment
+      - listitem [ref=e46]:
+        - 'link "‘Could you send me some nude photos?’: Soccer players accuse coach of abuse, urge FIFA to act in lightning rod case" [ref=e47] [cursor=pointer]':
+          - /url: /2026/11/27/americas/argentina-women-soccer-coach-harassment-allegations-intl
+      - listitem [ref=e48]:
+        - link "I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong" [ref=e49] [cursor=pointer]:
+          - /url: /2026/11/27/tech/apple-watch-siri-recap
+      - listitem [ref=e50]:
+        - link "The largest art heist in history happened in 81 minutes. The case is still unsolved" [ref=e51] [cursor=pointer]:
+          - /url: /2026/11/27/us/gardner-museum-art-heist-boston
+      - listitem [ref=e52]:
+        - link "The case that illustrates how Trump’s retribution campaign is falling short" [ref=e53] [cursor=pointer]:
+          - /url: /2026/11/27/politics/trump-retribution-campaign-prosecution
+      - listitem [ref=e54]:
+        - link "The world’s biggest city museum opens with a $570M price tag, royal relics and a revolting ‘fatberg’" [ref=e55] [cursor=pointer]:
+          - /url: /2026/11/27/style/london-museum-opens-objects
+      - listitem [ref=e56]:
+        - link "Putin showed ‘restraint’ by not using nuclear weapons, Kushner says" [ref=e57] [cursor=pointer]:
+          - /url: /2026/11/26/world/putin-restraint-nuclear-ukraine-kushner-intl
+      - listitem [ref=e58]:
+        - link "New Mexico authorities search for pregnant woman who escaped during prison transport" [ref=e59] [cursor=pointer]:
+          - /url: /2026/11/27/us/new-mexico-pregnant-prison-inmate-escape-hnk
+      - listitem [ref=e60]:
+        - link "Alleged Russia-directed sabotage in Europe risks mass-casualty event, think tank warns" [ref=e61] [cursor=pointer]:
+          - /url: /2026/11/26/europe/russias-europe-ukraine-iiss-report-intl-hnk-ml
+      - listitem [ref=e62]:
+        - link "At least 31 killed in fuel tanker fire near Cairo, Egyptian authorities say" [ref=e63] [cursor=pointer]:
+          - /url: /2026/11/25/middleeast/cairo-egypt-tanker-fire-latam-intl
+      - listitem [ref=e64]:
+        - link "The government says Iowa detonation results exceeded expectations. Now what?" [ref=e65] [cursor=pointer]:
+          - /url: /2026/11/25/us/iowa-lead-detonation-what-next
+      - listitem [ref=e66]:
+        - link "European Central Bank set to appoint its first Spanish leader" [ref=e67] [cursor=pointer]:
+          - /url: /2026/11/26/business/ecb-president-pablo-hernandez-de-cos-intl
+      - listitem [ref=e68]:
+        - link "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement" [ref=e69] [cursor=pointer]:
+          - /url: /2026/11/26/middleeast/italians-killed-iranian-attack-kuwait-intl
+      - listitem [ref=e70]:
+        - link "Israel intensifies assassinations in Gaza as US urges Netanyahu to proceed with ceasefire plan" [ref=e71] [cursor=pointer]:
+          - /url: /2026/11/26/middleeast/israel-gaza-assassinations-intl
+      - listitem [ref=e72]:
+        - link "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio" [ref=e73] [cursor=pointer]:
+          - /url: /2026/11/26/americas/trump-cuba-midterms-rubio-analysis-intl-latam
+      - listitem [ref=e74]:
+        - link "Russian oil firm Lukoil’s overseas assets sold to investors led by US billionaire Todd Boehly" [ref=e75] [cursor=pointer]:
+          - /url: /2026/11/25/business/lukoil-sale-todd-boehly-intl
+      - listitem [ref=e76]:
+        - link "French actor Gerard Depardieu to face trial for rape, his lawyer says" [ref=e77] [cursor=pointer]:
+          - /url: /2026/11/26/europe/gerard-depardieu-courts-intl
+      - listitem [ref=e78]:
+        - link "At least 9 injured by large explosion and fire at major oil facility in Bangkok" [ref=e79] [cursor=pointer]:
+          - /url: /2026/11/26/asia/thailand-bangkok-explosion-fire-intl
+      - listitem [ref=e80]:
+        - link "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space" [ref=e81] [cursor=pointer]:
+          - /url: /2026/11/26/business/spacex-satellites-space-data-centers-intl
+      - listitem [ref=e82]:
+        - link "At the gym with the CEO who made us wait 13 years for GTA VI" [ref=e83] [cursor=pointer]:
+          - /url: /2026/11/26/business/strauss-zelnick-gta-vi-the-program
+      - listitem [ref=e84]:
+        - link "SNAP’s work mandate doesn’t always require employment. There’s a lesser-known way to fulfill it" [ref=e85] [cursor=pointer]:
+          - /url: /2026/11/26/politics/snap-work-requirement-volunteer
+      - listitem [ref=e86]:
+        - link "A doctor’s guide to surviving — and enjoying — holiday feasting while on GLP‑1 medication" [ref=e87] [cursor=pointer]:
+          - /url: /2026/11/26/health/holiday-eating-glp-1
+      - listitem [ref=e88]:
+        - link "Aaron Rodgers’ strange NFL trip may be over. The incendiary final act is a fitting last chapter" [ref=e89] [cursor=pointer]:
+          - /url: /2026/11/26/sport/aaron-rodgers-pittsburgh-steelers-analysis
+      - listitem [ref=e90]:
+        - link "Angelina Jolie and Brad Pitt settle years-long legal battle over French winery" [ref=e91] [cursor=pointer]:
+          - /url: /2026/11/26/entertainment/angelina-jolie-brad-pitt-winery-lawsuit-scli-intl
+      - listitem [ref=e92]:
+        - link "Artists are quitting Instagram and Facebook over fears AI will steal their work" [ref=e93] [cursor=pointer]:
+          - /url: /2026/11/26/tech/artists-meta-ai-slop-instagram-facebook
+      - listitem [ref=e94]:
+        - link "How the Nvidia scandal lifted the curtain on a loophole that’s giving China access to US chips" [ref=e95] [cursor=pointer]:
+          - /url: /2026/11/14/tech/china-megaspeed-nvidia-scandal-hnk-intl
+      - listitem [ref=e96]:
+        - link "Veruschka, one of world’s first supermodels, dies at 87" [ref=e97] [cursor=pointer]:
+          - /url: /2026/11/26/style/supermodel-veruschka-dies-hnk-intl
+      - listitem [ref=e98]:
+        - link "100th Macy’s Thanksgiving Day Parade moved to Saturday due to projected storm" [ref=e99] [cursor=pointer]:
+          - /url: /2026/11/25/us/macys-thanksgiving-day-parade-postponed
+      - listitem [ref=e100]:
+        - 'link "Judge blocks Trump’s FCC from targeting ABC stations: ‘This is not a close case’" [ref=e101] [cursor=pointer]':
+          - /url: /2026/11/25/media/trump-fcc-carr-disney-abc-stations-judge-blocked
+      - listitem [ref=e102]:
+        - link "A man in Boston won $1 million in the lottery. Then ICE arrested him" [ref=e103] [cursor=pointer]:
+          - /url: /2026/11/25/us/boston-lottery-ice-arrest
+      - listitem [ref=e104]:
+        - link "North Korea’s Kim Jong Un urges wider tactical nuclear deployment during inspection of weapons facilities" [ref=e105] [cursor=pointer]:
+          - /url: /2026/11/25/asia/north-korea-nuclear-weapons-latam-intl
+      - listitem [ref=e106]:
+        - link "Andy Taylor, original guitarist for Duran Duran, dies at 65" [ref=e107] [cursor=pointer]:
+          - /url: /2026/11/25/entertainment/andy-taylor-duran-duran-death
+      - listitem [ref=e108]:
+        - link "Full extent of Christa Pike injuries ‘still unknown’ 2 months after her botched execution, her attorney says in legal filing" [ref=e109] [cursor=pointer]:
+          - /url: /2026/11/24/us/christa-pike-condition-update
+      - listitem [ref=e110]:
+        - link "Aaron Rodgers released by Steelers after going scorched earth on coach Mike McCarthy" [ref=e111] [cursor=pointer]:
+          - /url: /2026/11/25/sport/aaron-rodgers-mike-mccarthy-steelers
+      - listitem [ref=e112]:
+        - link "Vance says he was told Huang was not under investigation" [ref=e113] [cursor=pointer]:
+          - /url: /2026/11/25/politics/vance-jensen-huang-investigation
+      - listitem [ref=e114]:
+        - link "6 relatives on a fishing trip were killed after their plane crashed near Mississippi’s Horn Island" [ref=e115] [cursor=pointer]:
+          - /url: /2026/11/24/us/plane-crash-mississippi-horn-island
+      - listitem [ref=e116]:
+        - link "CIA hit by hack impacting unclassified information" [ref=e117] [cursor=pointer]:
+          - /url: /2026/11/24/politics/cia-odni-hack-unclassified-information
+      - listitem [ref=e118]:
+        - link "Cufflinks and clock stolen during break-in at country home of Prince William and wife Kate, court hears" [ref=e119] [cursor=pointer]:
+          - /url: /2026/11/24/uk/uk-royals-william-kate-country-home-intl
+      - listitem [ref=e120]:
+        - link "What’s your snow situation this season?" [ref=e121] [cursor=pointer]:
+          - /url: /weather/snow-totals-tracker-dg
+      - listitem [ref=e122]:
+        - link "Tracking winter weather advisories across the US" [ref=e123] [cursor=pointer]:
+          - /url: /us/winter-weather-warnings-advisories-tracker-us-dg
+      - listitem [ref=e124]:
+        - link "Kilmar Abrego Garcia, illegally deported by the Trump administration, arrives in Spain after voluntarily leaving the US" [ref=e125] [cursor=pointer]:
+          - /url: /2026/11/24/politics/kilmar-abrego-garcia-self-deporting-to-spain
+      - listitem [ref=e126]:
+        - link "New images reveal stadium-size crater left by humanity’s first planetary defense test" [ref=e127] [cursor=pointer]:
+          - /url: /2026/11/25/science/hera-mission-dimorphos-asteroid-arrival-images
+      - listitem [ref=e128]:
+        - link "The world is heating up catastrophically yet climate action is in chaos. What happened?" [ref=e129] [cursor=pointer]:
+          - /url: /2026/11/25/climate/cop31-chaos-fossil-fuels-oil-producing-countries
+      - listitem [ref=e130]:
+        - link "Netanyahu gets major legal boost as court casts doubt on corruption case" [ref=e131] [cursor=pointer]:
+          - /url: /2026/11/25/middleeast/netanyahu-corruption-charges-legal-boost-intl
+      - listitem [ref=e132]:
+        - link "Young Britons’ sex lives have fallen off a cliff, major survey shows" [ref=e133] [cursor=pointer]:
+          - /url: /2026/11/25/uk/uk-sex-study-scli-intl
+      - listitem [ref=e134]:
+        - link "The Steelers are benching Aaron Rodgers, with Mason Rudolph to start at QB vs Broncos" [ref=e135] [cursor=pointer]:
+          - /url: /2026/11/25/sport/aaron-rodgers-benched
+      - listitem [ref=e136]:
+        - link "Everything is falling apart. Here’s how to enjoy the looming tech apocalypse" [ref=e137] [cursor=pointer]:
+          - /url: /2026/11/25/entertainment/looming-tech-apocalypse-what-to-watch
+      - listitem [ref=e138]:
+        - link "The Supreme Court is about to take a closer look at Trump’s immigration agenda" [ref=e139] [cursor=pointer]:
+          - /url: /2026/11/25/politics/forget-congress-it-is-the-supreme-court-that-will-decide-trumps-immigration-agenda
+      - listitem [ref=e140]:
+        - link "US economy grew faster last quarter than initially reported" [ref=e141] [cursor=pointer]:
+          - /url: /2026/11/25/economy/us-pce-inflation-spending-gdp
+      - listitem [ref=e142]:
+        - link "Trump calls El-Sayed ‘smart guy’ and says he’ll meet with him about ‘Trumpcare’" [ref=e143] [cursor=pointer]:
+          - /url: /2026/11/24/politics/trump-abdul-el-sayed-medicare-for-all
+      - listitem [ref=e144]:
+        - link "FAA tightens ‘Line Up and Wait’ runway safety rules ahead of Thanksgiving travel rush" [ref=e145] [cursor=pointer]:
+          - /url: /2026/11/24/us/runway-rules-thanksgiving
+      - listitem [ref=e146]:
+        - link "Business class now has so many perks it’s created a billion-dollar headache for airlines" [ref=e147] [cursor=pointer]:
+          - /url: /travel/first-business-class-flights-cabin-classes
+      - listitem [ref=e148]:
+        - link "Brad Pitt’s new movie is secretly one of the wokest films of the year" [ref=e149] [cursor=pointer]:
+          - /url: /2026/11/25/entertainment/brad-pitt-cliff-booth-movie
+      - listitem [ref=e150]:
+        - link "Democrats cracked the GOP’s southern ‘red wall’ this year. Now they’re plotting how to tear it down" [ref=e151] [cursor=pointer]:
+          - /url: /2026/11/25/politics/democrats-south-midterm-upsets
+      - listitem [ref=e152]:
+        - link "This nation had a security pact with China. It’s just signed a deal with a US ally instead" [ref=e153] [cursor=pointer]:
+          - /url: /2026/11/24/australia/solomon-islands-australia-security-pact-intl-hnk
+      - listitem [ref=e154]:
+        - link "Miss Universe crowns winner after another turbulent year for world’s biggest pageant" [ref=e155] [cursor=pointer]:
+          - /url: /2026/11/25/style/miss-universe-2026-winner
+      - listitem [ref=e156]:
+        - link "Army details plan to contain lead dust ahead of Wednesday detonation in Iowa" [ref=e157] [cursor=pointer]:
+          - /url: /2026/11/24/us/iowa-lead-detonation-army
+      - listitem [ref=e158]:
+        - link "Georgia’s Fulton County ordered to give copy of 2020 election records seized by FBI to state board" [ref=e159] [cursor=pointer]:
+          - /url: /2026/11/24/politics/judge-orders-fulton-county-election-records-state-board
+      - listitem [ref=e160]:
+        - 'link "Exclusive: FAA probe zeroes in on culprit of nationwide ground stop, but agency still faces tough questions" [ref=e161] [cursor=pointer]':
+          - /url: /2026/11/24/politics/faa-identifies-cause-nationwide-ground-stop
+      - listitem [ref=e162]:
+        - link "Fort Hood mass shooter asks judge to halt firing-squad execution set for next week" [ref=e163] [cursor=pointer]:
+          - /url: /2026/11/24/politics/fort-hood-mass-shooter-asks-halt-execution
+      - listitem [ref=e164]:
+        - link "Trump says pardon for Jensen Huang is ‘always an option’ but likely won’t be needed" [ref=e165] [cursor=pointer]:
+          - /url: /2026/11/24/politics/jensen-huang-trump-pardon-option-nvidia
+      - listitem [ref=e166]:
+        - link "US court convicts China’s Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business" [ref=e167] [cursor=pointer]:
+          - /url: /2026/11/24/china/china-huawei-iran-conviction-intl-hnk
+      - listitem [ref=e168]:
+        - link "A federal grand jury indicts Thomas Markle on child sex abuse material charges" [ref=e169] [cursor=pointer]:
+          - /url: /2026/11/24/us/thomas-markle-indicted
+      - listitem [ref=e170]:
+        - 'link "Like ‘family businesses’: Inside the Nvidia board that ousted and rehired Jensen Huang" [ref=e171] [cursor=pointer]':
+          - /url: /2026/11/24/tech/nvidia-board-jensen-huang
+      - listitem [ref=e172]:
+        - 'link "School shootings in the US: Fast facts" [ref=e173] [cursor=pointer]':
+          - /url: /us/school-shootings-fast-facts-dg
+      - listitem [ref=e174]:
+        - link "After a rocky year, Ariana Grande brings the ‘Focker’ franchise into 2026" [ref=e175] [cursor=pointer]:
+          - /url: /2026/11/22/entertainment/ariana-grande-focker-in-law
+      - listitem [ref=e176]:
+        - link "Trump just handed Democrats a political gift" [ref=e177] [cursor=pointer]:
+          - /url: /2026/11/24/politics/trump-democrats-jensen-huang
+      - listitem [ref=e178]:
+        - link "Inmates allegedly ran a $1 million scam after phones were delivered into their prisons by drone" [ref=e179] [cursor=pointer]:
+          - /url: /2026/11/24/politics/1-million-dollar-scam-phones-were-delivered-into-prison-by-drone
+      - listitem [ref=e180]:
+        - 'link "From death row to a botched execution and back: A timeline of Christa Pike’s case" [ref=e181] [cursor=pointer]':
+          - /url: /us/christa-pike-case-timeline
+      - listitem [ref=e182]:
+        - link "Judge initially blocked DOJ from searching Ilhan Omar’s home, court docs show" [ref=e183] [cursor=pointer]:
+          - /url: /2026/11/24/politics/judge-blocked-doj-from-searching-ilhan-omar-home
+      - listitem [ref=e184]:
+        - link "Jensen Huang apologizes to employees, says he’s in therapy" [ref=e185] [cursor=pointer]:
+          - /url: /2026/11/24/tech/jensen-huang-apologies-employees-therapy
+      - listitem [ref=e186]:
+        - link "Utah scores win against Kalshi as company halts operations in state" [ref=e187] [cursor=pointer]:
+          - /url: /2026/11/24/politics/utah-criminal-charges-kalshi-dropped
+      - listitem [ref=e188]:
+        - 'link "One every four minutes: 720,000 Russian soldiers killed since start of Ukraine war, new data suggests" [ref=e189] [cursor=pointer]':
+          - /url: /2026/11/24/europe/putin-russia-war-soldier-death-toll-intl
+      - listitem [ref=e190]:
+        - link "Pope Francis battled visions of the devil during a two-year spiritual crisis, diaries reveal" [ref=e191] [cursor=pointer]:
+          - /url: /2026/11/24/europe/pope-francis-private-diaries-intl-latam
+      - listitem [ref=e192]:
+        - link "University of Michigan’s athletic department in fresh turmoil after last-minute reversal on hiring new athletic director" [ref=e193] [cursor=pointer]:
+          - /url: /2026/11/24/sport/michigan-athletic-director
+      - listitem [ref=e194]:
+        - link "The Trump team is getting more and more evasive about Jensen Huang" [ref=e195] [cursor=pointer]:
+          - /url: /2026/11/24/politics/trump-jensen-huang-nvidia-messaging
+      - listitem [ref=e196]:
+        - link "Iran flogs female singer and four members of concert team over her performance without hijab" [ref=e197] [cursor=pointer]:
+          - /url: /2026/11/23/middleeast/iran-flogs-singer-parastoo-ahmadi-latam-intl
+      - listitem [ref=e198]:
+        - link "Senegal reinstated as 2025 AFCON champion after winning appeal" [ref=e199] [cursor=pointer]:
+          - /url: /2026/11/24/sport/afcon-cas-decision-morocco-senegal
+      - listitem [ref=e200]:
+        - link "Iran’s leaders want a baby boom. A struggling economy stands in the way" [ref=e201] [cursor=pointer]:
+          - /url: /2026/11/24/middleeast/iran-population-supreme-leader-baby-boom-intl
+      - listitem [ref=e202]:
+        - link "Key Chinese Communist Party figure placed under corruption probe as Xi’s purge escalates" [ref=e203] [cursor=pointer]:
+          - /url: /2026/11/24/china/china-chen-jining-investigated-purge-intl-hnk
+      - listitem [ref=e204]:
+        - link "El Niño and climate change could make flying hazards more frequent — and dangerous" [ref=e205] [cursor=pointer]:
+          - /url: /2026/11/24/climate/flying-turbulence-ice-aviation-hazards-el-nino
+      - listitem [ref=e206]:
+        - link "Trump’s stunning show of raw power and what it means" [ref=e207] [cursor=pointer]:
+          - /url: /2026/11/24/politics/trump-nvidia-jensen-huang-doj-newsom
+      - listitem [ref=e208]:
+        - link "Horn Island, where beauty and serenity meet the mystery surrounding Nolan Wells’ death" [ref=e209] [cursor=pointer]:
+          - /url: /2026/11/24/us/horn-island-mississippi-nolan-wells
+  - contentinfo [ref=e211]:
+    - paragraph [ref=e212]:
+      - link "Go to the full CNN experience" [ref=e213] [cursor=pointer]:
+        - /url: https://www.cnn.com/
+    - paragraph [ref=e214]: © 2026 Cable News Network. A Warner Bros. Discovery Company. All Rights Reserved.
+    - paragraph [ref=e215]:
+      - link "Terms of Use" [ref=e216] [cursor=pointer]:
+        - /url: https://www.cnn.com/terms
+      - text: "|"
+      - link "Privacy Policy" [ref=e217] [cursor=pointer]:
+        - /url: https://www.cnn.com/privacy
+      - text: "|"
+      - link "Ad Choices" [ref=e218] [cursor=pointer]:
+        - /url: https://www.cnn.com/ad-choices
+      - text: "|"
+      - link "Your Privacy Choices" [ref=e219] [cursor=pointer]:
+        - /url: ""

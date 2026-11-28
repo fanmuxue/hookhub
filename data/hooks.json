@@ -1,0 +1,184 @@
+[
+  {
+    "id": "destructive-command-guard",
+    "name": "destructive_command_guard",
+    "category": "security",
+    "description": "Blocks destructive shell, git, database and cloud commands before Claude can run them, using 50+ built-in safety packs.",
+    "repoUrl": "https://github.com/Dicklesworthstone/destructive_command_guard"
+  },
+  {
+    "id": "cc-safety-net",
+    "name": "cc-safety-net",
+    "category": "security",
+    "description": "Blocks destructive git and filesystem commands, and attempts to read sensitive files, before a tool call runs.",
+    "repoUrl": "https://github.com/kenryu42/cc-safety-net"
+  },
+  {
+    "id": "claude-ignore",
+    "name": "claude-ignore",
+    "category": "security",
+    "description": "Stops Claude from reading files that match your `.claudeignore` patterns, the way `.gitignore` works.",
+    "repoUrl": "https://github.com/li-zhixin/claude-ignore"
+  },
+  {
+    "id": "tool-gate-hook",
+    "name": "tool-gate-hook",
+    "category": "security",
+    "description": "Applies TOML rules to allow, deny or prompt on each tool call, and logs every decision it makes.",
+    "repoUrl": "https://github.com/kornysietsma/tool-gate-hook"
+  },
+  {
+    "id": "agent-guard",
+    "name": "agent-guard",
+    "category": "security",
+    "description": "Blocks `.env` reads and secret-like writes in real time, with gitleaks plus git and CI backstops.",
+    "repoUrl": "https://github.com/JeongJaeSoon/agent-guard"
+  },
+  {
+    "id": "eslint-plugin-ai-guard",
+    "name": "eslint-plugin-ai-guard",
+    "category": "formatting",
+    "description": "Feeds ESLint findings back to the agent after edits and blocks completion when a change weakens tests.",
+    "repoUrl": "https://github.com/ai-guard-dev/eslint-plugin-ai-guard"
+  },
+  {
+    "id": "ruff-claude-hook",
+    "name": "ruff-claude-hook",
+    "category": "formatting",
+    "description": "Runs Ruff linting and formatting automatically on the Python files Claude writes.",
+    "repoUrl": "https://github.com/TMYuan/ruff-claude-hook"
+  },
+  {
+    "id": "sloppy",
+    "name": "sloppy",
+    "category": "formatting",
+    "description": "Static analysis for the PHP debt AI agents leave behind, run as Claude Code hooks with a deterministic fix pass.",
+    "repoUrl": "https://github.com/Heyosseus/sloppy"
+  },
+  {
+    "id": "andon",
+    "name": "Andon",
+    "category": "formatting",
+    "description": "Stop hooks that keep the agent from claiming work is done without proof, turning each defect into a permanent check.",
+    "repoUrl": "https://github.com/PrimeFoldTools/Andon"
+  },
+  {
+    "id": "cc-notifier",
+    "name": "cc-notifier",
+    "category": "notifications",
+    "description": "Sends smart macOS and push notifications when Claude needs attention or finishes a task.",
+    "repoUrl": "https://github.com/trentmcnitt/cc-notifier"
+  },
+  {
+    "id": "claude-code-toast",
+    "name": "claude-code-toast",
+    "category": "notifications",
+    "description": "A Notification hook that shows a macOS toast when Claude is waiting on you.",
+    "repoUrl": "https://github.com/eyalzh/claude-code-toast"
+  },
+  {
+    "id": "aily",
+    "name": "aily",
+    "category": "notifications",
+    "description": "Sends Claude Code notifications to Discord, with one thread per tmux session.",
+    "repoUrl": "https://github.com/jiunbae/aily"
+  },
+  {
+    "id": "claude-memory-compiler",
+    "name": "claude-memory-compiler",
+    "category": "session",
+    "description": "Captures sessions and compiles them into a cross-referenced knowledge base that evolves with the codebase.",
+    "repoUrl": "https://github.com/coleam00/claude-memory-compiler"
+  },
+  {
+    "id": "context-mode",
+    "name": "context-mode",
+    "category": "session",
+    "description": "Keeps tool output out of the context window using a local sandbox and SQLite full-text search.",
+    "repoUrl": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "id": "continuous-claude-v3",
+    "name": "Continuous-Claude-v3",
+    "category": "session",
+    "description": "Hooks that maintain state across sessions with ledgers and handoffs, and run MCP calls without polluting context.",
+    "repoUrl": "https://github.com/parcadei/Continuous-Claude-v3"
+  },
+  {
+    "id": "entire-cli",
+    "name": "entireio/cli",
+    "category": "git",
+    "description": "Captures agent sessions alongside your commits, creating a searchable record of how the code was written.",
+    "repoUrl": "https://github.com/entireio/cli"
+  },
+  {
+    "id": "klaudiush",
+    "name": "klaudiush",
+    "category": "git",
+    "description": "A validation dispatcher that enforces git workflow standards, commit message conventions and code quality rules.",
+    "repoUrl": "https://github.com/smykla-skalski/klaudiush"
+  },
+  {
+    "id": "no-ai-attribution",
+    "name": "no-ai-attribution",
+    "category": "git",
+    "description": "Blocks AI attribution trailers and \"generated with\" footers from landing in commits, pull requests and issues.",
+    "repoUrl": "https://github.com/the-mentor/no-ai-attribution"
+  },
+  {
+    "id": "ecotokens",
+    "name": "ecotokens",
+    "category": "observability",
+    "description": "Compresses shell output and file reads before they reach the model, and tracks the dollars saved.",
+    "repoUrl": "https://github.com/hansipie/ecotokens"
+  },
+  {
+    "id": "tokendoctor",
+    "name": "tokendoctor",
+    "category": "observability",
+    "description": "Replays your past sessions to show where tokens were wasted, then applies the savings you choose.",
+    "repoUrl": "https://github.com/localixai/tokendoctor"
+  },
+  {
+    "id": "heard",
+    "name": "heard",
+    "category": "voice",
+    "description": "Reads a spoken summary of your agent's progress aloud when it finishes, fails or needs approval, running locally.",
+    "repoUrl": "https://github.com/heardlabs/heard"
+  },
+  {
+    "id": "claude-code-hooks-voice",
+    "name": "claude-code-hooks (voice)",
+    "category": "voice",
+    "description": "Gives each hook event its own spoken announcement.",
+    "repoUrl": "https://github.com/shanraisshan/claude-code-hooks"
+  },
+  {
+    "id": "taskmaster",
+    "name": "taskmaster",
+    "category": "workflow",
+    "description": "A Stop hook that keeps the agent working until every plan item and user request is complete.",
+    "repoUrl": "https://github.com/blader/taskmaster"
+  },
+  {
+    "id": "oh-my-agent",
+    "name": "oh-my-agent",
+    "category": "workflow",
+    "description": "Installs domain presets, project hooks and parallel workflows with test gates for Claude Code.",
+    "repoUrl": "https://github.com/first-fluke/oh-my-agent"
+  },
+  {
+    "id": "claude-code-prompt-improver",
+    "name": "claude-code-prompt-improver",
+    "category": "workflow",
+    "description": "Rewrites loose prompts into precise ones before Claude ever sees them.",
+    "repoUrl": "https://github.com/severity1/claude-code-prompt-improver"
+  },
+  {
+    "id": "subagent-tuner",
+    "name": "subagent-tuner",
+    "category": "workflow",
+    "description": "Picks the model and reasoning effort for every subagent a session spawns.",
+    "repoUrl": "https://github.com/Kruhlikau/subagent-tuner"
+  }
+]
